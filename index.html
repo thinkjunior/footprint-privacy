@@ -3,68 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy · Footprint (Time Footprint)</title>
+<title>Privacy Policy · Footprint (时光足迹)</title>
 <style>
   body { font-family: -apple-system, "Segoe UI", Roboto, "Microsoft YaHei", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
-  h1 { font-size: 1.6em; border-bottom: 2px solid #2196F3; padding-bottom: .3em; }
+  h1 { font-size: 1.6em; border-bottom: 2px solid #6A3CE3; padding-bottom: .3em; }
   h2 { font-size: 1.15em; margin-top: 1.6em; }
   .zh { color: #555; }
   .meta { color: #888; font-size: .9em; }
   ul { padding-left: 1.4em; }
-  .box { background: #f5f8ff; border-left: 4px solid #2196F3; padding: 10px 16px; border-radius: 4px; }
+  .box { background: #f5f2ff; border-left: 4px solid #6A3CE3; padding: 10px 16px; border-radius: 4px; }
 </style>
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="meta">App: <b>Footprint</b> (package: <code>com.junior.apptimetracker</code>)<br>
+<p class="meta">App: <b>Footprint / 时光足迹</b> (package: <code>com.junior.apptimetracker</code>)<br>
 Developer: <b>JuniorDev</b> · Contact: <b>thinkjunior@yeah.net</b><br>
-Effective date: 2026-12-04 · Last updated: 2026-12-04</p>
+Effective date: 2026-12-08 · Last updated: 2026-12-08</p>
 
 <h2>English</h2>
 <div class="box"><b>Footprint does not collect, transmit, or share any personal data.</b> It works entirely offline on your device.</div>
 <h2>1. What data the app processes</h2>
 <ul>
-  <li><b>App usage statistics</b> (foreground time per installed app), read locally from the Android system API <code>UsageStatsManager</code> after you grant the system "Usage access" permission.</li>
-  <li>This data is stored <b>only in a local database on your device</b> (Room/SQLite). It is never uploaded to any server, and the app has no networking code whatsoever.</li>
+  <li><b>App usage statistics</b> (foreground duration, hourly distribution, and launch timeline per app), read locally from the Android system API <code>UsageStatsManager</code> only after you agree to this policy and grant "Usage access" permission.</li>
+  <li><b>Installed app list</b> (<code>QUERY_ALL_PACKAGES</code>), used solely on-device via <code>PackageManager</code> to resolve package names into readable app names and icons for display.</li>
+  <li>All usage statistics, daily app limits, and focus timer sessions are stored <b>only in a local database on your device</b> (Room/SQLite). Nothing is uploaded to any server, and the app declares no network permission.</li>
 </ul>
 <h2>2. Permissions</h2>
 <ul>
-  <li><b>Usage access</b> (system setting, granted by you in Android Settings): required to read on-device usage statistics. You may revoke it at any time.</li>
-  <li>No other sensitive permissions (no location, camera, contacts, microphone, storage permission).</li>
+  <li><b>Usage access</b> (system setting, granted manually by you): required to read local usage statistics. Revocable at any time.</li>
+  <li><b>Query all packages</b>: used locally to display app names and icons alongside their usage time.</li>
+  <li>No location, camera, contacts, microphone, storage, or internet permissions.</li>
 </ul>
-<h2>3. Export / Import</h2>
-<p>The app can export its local statistics to a CSV file you choose, and import such a file. Files are handled by <i>you</i> via the system file picker; the app never sends them anywhere.</p>
+<h2>3. Export / Import &amp; Consent Withdrawal</h2>
+<p>You can export local statistics to a CSV file, import CSV backups, wipe cached usage records via Full Recalculation, or withdraw privacy consent at any time in Settings.</p>
 <h2>4. Donation link</h2>
-<p>The "Donate" button opens an external web page (PayPal) in your browser. No personal data is transferred by the app; PayPal's own privacy policy applies on that page.</p>
-<h2>5. Data deletion</h2>
-<p>Use the in-app "Full Recalc" function to wipe all locally stored statistics, or simply uninstall the app. No account, no cloud copy, nothing left behind.</p>
-<h2>6. Children</h2>
-<p>The app collects no personal data and is suitable for all ages.</p>
-<h2>7. Changes</h2>
-<p>If this policy changes, the new version will be published at this URL with an updated date.</p>
+<p>The "Support Developer" button opens an external PayPal page in your browser. No personal data is transferred by the app.</p>
+<h2>5. Children &amp; Updates</h2>
+<p>The app collects no personal data and is suitable for all ages. Policy updates will be published on this page and inside the app.</p>
 
 <h2 style="margin-top:2.2em">中文 <span class="zh">（Privacy Policy in Chinese）</span></h2>
-<div class="box"><b>本应用不收集、不上传、不共享任何个人数据</b>，全程离线运行。</div>
-<h2>1. 应用处理的数据</h2>
+<div class="box"><b>本应用不收集、不上传、不共享任何个人数据</b>，全程纯本地离线运行。</div>
+<h2>1. 应用在本地处理的数据</h2>
 <ul>
-  <li><b>应用使用时长统计</b>：在你授予系统"使用情况访问权限"后，由 Android 本地接口 <code>UsageStatsManager</code> 读取。</li>
-  <li>所有数据<b>仅保存在你手机本地的数据库</b>（Room/SQLite）中，本应用没有任何网络上传功能。</li>
+  <li><b>应用使用情况统计</b>：仅在您同意本隐私政策并在系统设置中手动授予「使用情况访问权限」后，由 Android 本地接口 <code>UsageStatsManager</code> 读取前台使用时长、24小时分布及启动足迹。</li>
+  <li><b>已安装应用列表</b>（<code>QUERY_ALL_PACKAGES</code>）：仅用于在本地通过 <code>PackageManager</code> 把包名匹配为可读的应用名称与图标，用于榜单、足迹与限额展示。</li>
+  <li>所有统计数据、每日应用限额与专注计时记录<b>仅保存在您手机本地的数据库</b>（Room/SQLite）中，本应用不申请网络权限、没有任何联网上传功能。</li>
 </ul>
-<h2>2. 权限</h2>
+<h2>2. 权限说明</h2>
 <ul>
-  <li><b>使用情况访问权限</b>（系统设置，由你手动授予）：用于读取本机使用统计，可随时撤销。</li>
-  <li>无其他敏感权限（不申请位置、相机、通讯录、麦克风、存储权限）。</li>
+  <li><b>使用情况访问权限</b>：由您在系统设置中手动授予，可随时撤销。</li>
+  <li><b>读取已安装应用列表</b>：仅用于本地显示应用名称与图标。</li>
+  <li>不申请位置、相机、通讯录、麦克风、存储及网络权限。</li>
 </ul>
-<h2>3. 导出 / 导入</h2>
-<p>应用可将本地统计导出为你自选位置的 CSV 文件，也可导入同类文件。文件由你通过系统文件选择器操作，应用不会将其发送到任何地方。</p>
+<h2>3. 导出 / 导入与撤回同意</h2>
+<p>您可随时在「设置」中导出 CSV 备份、导入恢复、通过「彻底重算」清空本地统计缓存，或随时撤回隐私政策授权。</p>
 <h2>4. 打赏链接</h2>
-<p>"打赏支持"按钮会在浏览器中打开 PayPal 外部页面。应用不传输任何个人数据，该页面适用 PayPal 自身的隐私政策。</p>
-<h2>5. 数据删除</h2>
-<p>使用应用内"彻底重算"功能即可清空全部本地统计，或直接卸载应用。无账号体系、无云端副本。</p>
-<h2>6. 儿童隐私</h2>
-<p>本应用不收集个人数据，适合所有年龄段。</p>
-<h2>7. 政策更新</h2>
-<p>政策如有变更，将在此页面发布并更新生效日期。</p>
+<p>「打赏支持开发者」按钮仅会调用系统浏览器打开 PayPal 外部页面，应用本身不传输任何个人数据。</p>
+<h2>5. 未成年人保护与政策更新</h2>
+<p>本应用不收集个人数据，适合所有年龄段用户。政策如有更新，将在应用内与本页面同步公布。</p>
 
 <p class="meta" style="margin-top:2em">© 2026 JuniorDev</p>
 </body>
